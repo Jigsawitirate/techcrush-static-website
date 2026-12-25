@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to TechCrush Cohort 10</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7f5;--panel:#fff;--ink:#152923;--muted:#64766f;--line:#e0e9e4;--green:#087b59;--green2:#16aa7d;--soft:#e7f5ee;--nav:#102c25;--shadow:0 6px 25px #123c2610;--font:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+html[data-theme="dark"]{color-scheme:dark;--bg:#101d19;--panel:#182a24;--ink:#eef7f1;--muted:#a9bdb1;--line:#30443a;--green:#71d9ae;--green2:#22ad7d;--soft:#203d30;--nav:#0b2019;--shadow:0 8px 30px #0003}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 var(--font)}a{color:var(--green)}button,input{font:inherit}button,a,input,summary{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #37bf93;outline-offset:3px}button{border:0;border-radius:10px}
+.layout{min-height:100vh;display:grid;grid-template-columns:238px minmax(0,1fr)}
+.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:30px 20px;background:var(--nav);color:#fff}
+.brand{display:flex;align-items:center;gap:11px;font-size:20px;letter-spacing:-.9px;font-weight:800;margin:0 7px 46px}.brand-mark{display:grid;place-items:center;width:36px;height:36px;background:#24d39a;color:#0c2d23;border-radius:12px;font-weight:900;font-size:20px}.sidebar small{color:#91b6a6;letter-spacing:1.2px;font-weight:700;font-size:10px;margin:0 12px 10px}.sidebar nav{display:grid;gap:5px}.sidebar nav a{display:flex;align-items:center;gap:12px;padding:12px 13px;color:#b9d1c6;text-decoration:none;border-radius:10px;font-weight:600}.sidebar nav a:hover,.sidebar nav a.active{color:white;background:#ffffff16}.sidebar nav a.active{box-shadow:inset 3px 0 #35d8a1}.nav-icon{width:20px;text-align:center;font-size:17px;line-height:1}.side-bottom{margin-top:auto;border-top:1px solid #ffffff22;padding:20px 8px 0;display:flex;gap:11px;align-items:center}.avatar{width:37px;height:37px;background:#285849;border-radius:50%;display:grid;place-items:center;color:#b8fce0;font-size:13px;font-weight:800;flex:none}.side-bottom strong{display:block;font-size:13px}.side-bottom span{font-size:11px;color:#a2c4b6}
+main{min-width:0;max-width:1560px;width:100%;margin:0 auto;padding:28px 38px 20px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}.topbar p{margin:0;color:var(--muted);font-size:13px}.topbar h2{font-size:23px;margin:0;letter-spacing:-.75px}.top-actions{display:flex;align-items:center;gap:10px}.theme-toggle,.menu-toggle{background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:9px 13px;font-weight:700}.menu-toggle{display:none}.cohort{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--green);border-radius:8px;padding:9px 12px;font-weight:700;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;background:#20b77e;display:inline-block}
+.hero{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr);gap:18px;margin-bottom:27px}.welcome{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:linear-gradient(120deg,#123e31,#066b50);color:white;padding:29px 30px;min-height:265px;display:flex;flex-direction:column;justify-content:center}.welcome:after,.welcome:before{content:"";position:absolute;border:1px solid #ffffff24;border-radius:50%;width:390px;height:390px;right:-172px;top:-100px;z-index:-1}.welcome:after{width:320px;height:320px;right:-137px;top:-65px;background:#ffffff07}.welcome .eyebrow{color:#9ae3c6;font-size:11px;font-weight:700;letter-spacing:1.4px;margin-bottom:12px}.welcome h1{font-size:clamp(27px,3.1vw,43px);line-height:1.11;letter-spacing:-1.7px;margin:0 0 12px;overflow-wrap:anywhere;max-width:100%}.lede{color:#d6eee4;max-width:565px;margin:0 0 22px;line-height:1.65}.namebox{display:flex;gap:8px;flex-wrap:wrap;max-width:565px}.namebox input{min-width:0;flex:1 1 140px;padding:12px 14px;border:1px solid #ffffff40;border-radius:9px;background:#ffffff14;color:#fff}.namebox input::placeholder{color:#b9d9cb}.namebox button{background:#ccf6e1;color:#123c2e;padding:12px 16px;font-weight:800}.namebox button:hover{background:#fff}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.overview{padding:21px 22px;display:flex;flex-direction:column}.panel-title{display:flex;justify-content:space-between;align-items:center;gap:12px}.overview h2{font-size:16px;margin:0}.overview a{font-size:12px;text-decoration:none;font-weight:700}.progress-ring{--pct:0%;width:122px;height:122px;display:grid;place-items:center;background:conic-gradient(var(--green2) var(--pct),var(--soft) 0);border-radius:50%;margin:17px auto 14px;transition:background .3s}.ring-inner{width:99px;height:99px;border-radius:50%;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center}.ring-inner strong{font-size:30px;line-height:1.1;letter-spacing:-1.5px}.ring-inner span{color:var(--muted);font-size:11px}.overview .count{margin:0;text-align:center;font-weight:700}.overview .hint{color:var(--muted);font-size:12px;text-align:center;margin:2px 0 0}
+section{scroll-margin-top:20px;margin-bottom:28px}section h2{font-size:21px;letter-spacing:-.65px;line-height:1.2;margin:0 0 7px}section .sub{margin:0 0 16px;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.tile-icon{display:grid;place-items:center;width:37px;height:37px;border-radius:11px;background:var(--soft);color:var(--green);font-size:19px;font-weight:800;margin-bottom:13px}.card h3{margin:0 0 6px;font-size:14px;line-height:1.35}.card p{color:var(--muted);margin:0;font-size:12px;line-height:1.65}
+.dashboard-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:17px;align-items:start}.dashboard-columns section{padding:21px;margin-bottom:0;min-width:0}.dashboard-columns{margin-bottom:28px}.path{list-style:none;counter-reset:stage;margin:0;padding:0;display:grid;gap:0}.path li{position:relative;padding:0 0 19px 46px;counter-increment:stage;min-height:52px}.path li:last-child{padding-bottom:0}.path li:not(:last-child):after{content:"";position:absolute;left:15px;top:31px;height:calc(100% - 32px);border-left:2px solid var(--line)}.path li:before{content:counter(stage,decimal-leading-zero);position:absolute;left:0;top:0;width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--soft);color:var(--green);font-weight:800;font-size:12px}.path b{font-size:14px;display:block;margin-bottom:3px}.path span{display:block;color:var(--muted);font-size:12px;line-height:1.5}
+.progress{height:7px;background:var(--soft);border-radius:99px;overflow:hidden;margin:1px 0 15px}.progress div{height:100%;width:0;background:var(--green2);border-radius:99px;transition:width .3s}.check{list-style:none;padding:0;margin:0;display:grid;gap:8px}.check label{display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-size:12px;line-height:1.45}.check label:hover{background:var(--soft)}.check input{accent-color:#10875d;width:17px;height:17px;flex:none;margin:0}.check input:checked+span{color:var(--muted);text-decoration:line-through}.check label:has(input:checked){background:var(--soft)}#cheer{font-size:12px;color:var(--green);font-weight:700;margin-top:10px;min-height:19px}
+.bottom-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.bottom-columns section{padding:21px}.console{background:#0e2922;border-radius:13px;padding:15px;color:#d4e8dd;font:12px/1.95 ui-monospace,Consolas,monospace;min-height:183px;overflow:auto}.console .bar{display:flex;gap:6px;margin-bottom:12px;align-items:center}.console .bar i{width:9px;height:9px;border-radius:50%;background:#e2b663}.console .bar i:first-child{background:#e88074}.console .bar i:last-child{background:#67d29f}.console .bar span{margin-left:7px;color:#a1c5b4;font-size:11px}.console .ok{color:#8ce5be}.console .final{color:#e7d6a1}.console #lines div{opacity:0;transform:translateY(4px);transition:.35s}.console #lines div.on{opacity:1;transform:none}
+details{border-bottom:1px solid var(--line);padding:12px 0}details:last-child{border-bottom:0}summary{cursor:pointer;font-weight:700;font-size:13px;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:20px;line-height:1;color:var(--green)}details[open] summary:after{content:"−"}details p{margin:9px 0 0;color:var(--muted);font-size:13px}footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;padding:16px 0}footer p{margin:0}footer strong{color:var(--ink)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:1130px){main{padding:24px}.layout{grid-template-columns:205px minmax(0,1fr)}.sidebar{padding:26px 14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1.35fr) minmax(215px,1fr)}.welcome{padding:24px}}
+@media(max-width:850px){.layout{display:block}.sidebar{position:fixed;top:0;bottom:0;left:0;width:245px;z-index:10;transform:translateX(-100%);transition:transform .22s}.sidebar.open{transform:none}.menu-toggle{display:inline-block}.topbar{margin-bottom:20px}.topbar h2{font-size:19px}main{padding:20px}.topbar p{font-size:11px}}
+@media(max-width:620px){main{padding:15px}.hero,.dashboard-columns,.bottom-columns{grid-template-columns:1fr}.hero{gap:12px}.welcome{min-height:0;padding:25px 20px}.welcome h1{font-size:34px}.overview{padding:18px}.grid{gap:10px}.card{padding:13px}.top-actions{gap:6px}.cohort{display:none}.topbar h2{font-size:17px}.theme-toggle,.menu-toggle{padding:8px 10px}.dashboard-columns section,.bottom-columns section{padding:17px}.bottom-columns{gap:0}footer{flex-wrap:wrap}.namebox button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head><body>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<div class="brand"><span class="brand-mark">T</span>TechCrush</div>
+<small>WORKSPACE</small>
+<nav aria-label="Main navigation">
+<a href="#overview" class="active"><span class="nav-icon" aria-hidden="true">▦</span>Overview</a>
+<a href="#expect"><span class="nav-icon" aria-hidden="true">◫</span>What to expect</a>
+<a href="#path"><span class="nav-icon" aria-hidden="true">↗</span>Learning path</a>
+<a href="#week1"><span class="nav-icon" aria-hidden="true">✓</span>Week one</a>
+<a href="#habits"><span class="nav-icon" aria-hidden="true">◈</span>Learning habits</a>
+<a href="#faq"><span class="nav-icon" aria-hidden="true">?</span>Help &amp; FAQ</a>
+</nav>
+<div class="side-bottom"><div class="avatar">TC</div><div><strong>Cohort 10</strong><span>Cloud Computing</span></div></div>
+</aside>
+<main id="overview">
+<header class="topbar"><div><h2>Learning overview</h2><p>Cloud Computing / Cohort 10</p></div><div class="top-actions"><button type="button" class="menu-toggle" id="menu" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">☰</button><div class="cohort"><span class="dot"></span>Cohort 10</div><button type="button" id="theme" class="theme-toggle" aria-pressed="false">☾ Dark</button></div></header>
+<div class="hero">
+<div class="welcome"><div class="eyebrow">CLOUD COMPUTING</div><h1 id="greeting">Welcome to Cohort 10.</h1>
+      <p class="lede">You are about to learn cloud computing by building real things: servers, networks, pipelines and the habits that keep them running. We are glad you are here.</p>
+      <form class="namebox" id="nameForm">
+        <label for="name" class="sr-only">Your first name</label>
+        <input id="name" type="text" placeholder="Your first name" autocomplete="given-name" maxlength="30">
+        <button type="submit">Personalise</button>
+      </form></div>
+<div class="overview panel"><div class="panel-title"><h2>Week one progress</h2><a href="#week1">View tasks ↗</a></div><div class="progress-ring" id="ring"><div class="ring-inner"><strong id="percentage">0%</strong><span>Complete</span></div></div><p class="count" id="doneCount">0 of 6 tasks completed</p><p class="hint">Your progress is saved on this device.</p></div>
+</div>
+  <section id="expect">
+    <h2>What to expect</h2>
+    <p class="sub">Cloud skills are learned by doing. Here is how the programme works.</p>
+    <div class="grid">
+      <div class="card"><span class="tile-icon" aria-hidden="true">⌘</span><h3>Hands-on first</h3><p>Most sessions end with something you built or deployed. Theory is there to support practice.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">◷</span><h3>Weekly rhythm</h3><p>Live classes, practical tasks, and a review of the work you submit. Keep up with the weekly pace.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">↗</span><h3>Learn in public</h3><p>Ask questions, share errors, and help others. Debugging together is how engineers grow.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">▤</span><h3>Build a portfolio</h3><p>Document your projects on GitHub. Employers want to see what you have built.</p></div>
+    </div>
+  </section>
+<div class="dashboard-columns">  <section id="path" class="panel">
+    <h2>Your learning path</h2>
+    <p class="sub">Each stage builds on the last. Your instructor will confirm exact dates and topics.</p>
+    <ol class="path">
+      <li><b>Foundations</b><span>Cloud concepts, Linux command line, and networking basics.</span></li>
+      <li><b>Core cloud services</b><span>Compute, storage, identity and access, and databases on a major cloud platform.</span></li>
+      <li><b>Automation</b><span>Infrastructure as code, version control with Git, and CI/CD pipelines.</span></li>
+      <li><b>Containers and operations</b><span>Docker, Kubernetes basics, monitoring, logging and cost control.</span></li>
+      <li><b>Capstone project</b><span>Design, deploy and present a complete cloud solution.</span></li>
+    </ol>
+  </section>  <section id="week1" class="panel">
+    <h2>Your first week</h2>
+    <p class="sub">Tick these off as you go. Your progress is saved in this browser.</p>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <ul class="check" id="check"></ul>
+    <div id="cheer" role="status" aria-live="polite"></div>
+  </section></div>
+  <section id="habits">
+    <h2>Habits that help you succeed</h2>
+    <div class="grid">
+      <div class="card"><span class="tile-icon" aria-hidden="true">✓</span><h3>Practise daily</h3><p>Thirty focused minutes every day beats one long session on the weekend.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">⌕</span><h3>Read the error</h3><p>Read the whole message before asking for help. Then share it with what you already tried.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">◈</span><h3>Watch your costs</h3><p>Cloud resources can bill you while idle. Delete what you are not using and set budget alerts.</p></div>
+      <div class="card"><span class="tile-icon" aria-hidden="true">⌑</span><h3>Protect your keys</h3><p>Never commit passwords or access keys to GitHub. Use environment variables and enable MFA on every account.</p></div>
+    </div>
+  </section>
+<div class="bottom-columns"><section class="panel"><h2>Cohort startup</h2><p class="sub">Your introduction to the command line.</p><div class="console" id="console" role="img" aria-label="Animated start-up messages ending with: Cohort 10 is ready">
+      <div class="bar"><i></i><i></i><i></i><span>cohort-startup</span></div>
+      <div id="lines"></div>
+    </div></section>  <section id="faq" class="panel">
+    <h2>Common questions</h2>
+    <details><summary>Do I need prior experience?</summary><p>No. Curiosity and consistency matter more than background. We start from the basics.</p></details>
+    <details><summary>What do I need for class?</summary><p>A laptop, a stable internet connection, and a free cloud account as guided by your instructor.</p></details>
+    <details><summary>I missed a session. What now?</summary><p>Watch the recording, complete the task, and ask your instructor or classmates about anything unclear.</p></details>
+    <details><summary>Where do I get help?</summary><p>Use the cohort community channel first, so everyone can learn from the answer. Contact your instructor for anything personal.</p></details>
+  </section></div>
+<footer><p><strong>TechCrush Cohort 10</strong> · Learn. Build. Deploy.</p><p id="links"></p></footer>
+</main></div>
+<script>
+// ---- Edit these values for your cohort ----
+const CONFIG = {
+  cohort: 10,
+  community: "",   // e.g. "https://chat.whatsapp.com/..." or Slack/Discord link
+  contact: ""      // e.g. "mailto:hello@techcrush.com"
+};
+const FIRST_WEEK = [
+  "Join the cohort community channel and introduce yourself",
+  "Set up your laptop and a code editor such as VS Code",
+  "Create a GitHub account and make your first repository",
+  "Sign up for a cloud account and turn on multi-factor authentication",
+  "Set a budget alert on your cloud account",
+  "Attend the orientation session and note your class schedule"
+];
+
+// ---- Console start-up sequence ----
+const msgs = [
+  ["$ provision cohort-" + CONFIG.cohort, ""],
+  ["Creating learners ........ done", "ok"],
+  ["Attaching curiosity ....... done", "ok"],
+  ["Opening community ......... done", "ok"],
+  ["Cohort " + CONFIG.cohort + " is ready. Welcome.", "final"]
+];
+const lines = document.getElementById("lines");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+msgs.forEach(([t, c], i) => {
+  const d = document.createElement("div");
+  d.textContent = t; if (c) d.className = c;
+  lines.appendChild(d);
+  setTimeout(() => d.classList.add("on"), reduce ? 0 : 500 + i * 650);
+});
+
+// ---- Personalised greeting ----
+const greeting = document.getElementById("greeting");
+function setName(n) {
+  const clean = n.trim().replace(/[<>]/g, "");
+  greeting.textContent = clean ? "Welcome, " + clean + "." : "Welcome to Cohort " + CONFIG.cohort + ".";
+}
+try { setName(localStorage.getItem("tc_name") || ""); } catch (e) {}
+const nameInput = document.getElementById("name");
+function applyName() {
+  setName(nameInput.value);
+  try { localStorage.setItem("tc_name", nameInput.value.trim()); } catch (err) {}
+}
+nameInput.addEventListener("input", applyName);
+document.getElementById("nameForm").addEventListener("submit", e => {
+  e.preventDefault();
+  applyName();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+try { nameInput.value = localStorage.getItem("tc_name") || ""; } catch (err) {}
+
+// ---- First-week checklist ----
+const list = document.getElementById("check");
+const bar = document.getElementById("bar");
+const cheer = document.getElementById("cheer");
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem("tc_done") || "[]"); } catch (e) {}
+function update() {
+  const boxes = [...list.querySelectorAll("input")];
+  const done = boxes.filter(b => b.checked).length;
+  const percent = Math.round(done / boxes.length * 100);
+  bar.style.width = percent + "%";
+  document.getElementById("ring").style.setProperty("--pct", percent + "%");
+  document.getElementById("percentage").textContent = percent + "%";
+  document.getElementById("doneCount").textContent = done + " of " + boxes.length + " tasks completed";
+  cheer.textContent = done === boxes.length ? "All set. You are ready for Cohort " + CONFIG.cohort + "." :
+                      done ? done + " of " + boxes.length + " done. Keep going." : "";
+  try { localStorage.setItem("tc_done", JSON.stringify(boxes.map(b => b.checked))); } catch (e) {}
+}
+if (!Array.isArray(saved)) saved = [];
+FIRST_WEEK.forEach((t, i) => {
+  const li = document.createElement("li");
+  const label = document.createElement("label");
+  const cb = document.createElement("input");
+  cb.type = "checkbox"; cb.checked = !!saved[i];
+  cb.addEventListener("change", update);
+  const s = document.createElement("span"); s.textContent = t;
+  label.append(cb, s); li.appendChild(label); list.appendChild(li);
+});
+update();
+
+// ---- Footer links ----
+const links = document.getElementById("links");
+[["Join the community", CONFIG.community], ["Contact us", CONFIG.contact]].forEach(([n, h]) => {
+  if (!h) return;
+  const a = document.createElement("a"); a.href = h; a.textContent = n;
+  if (links.childNodes.length) links.append(" | ");
+  links.appendChild(a);
+});
+
+const themeButton = document.getElementById("theme");
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeButton.textContent = theme === "dark" ? "☀ Light" : "☾ Dark";
+  themeButton.setAttribute("aria-pressed", String(theme === "dark"));
+}
+let theme = "light";
+try { theme = localStorage.getItem("tc_theme") || "light"; } catch(e) {}
+applyTheme(theme === "dark" ? "dark" : "light");
+themeButton.addEventListener("click", () => {
+  theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(theme);
+  try { localStorage.setItem("tc_theme", theme); } catch(e) {}
+});
+const sidebar = document.querySelector(".sidebar");
+const menu = document.getElementById("menu");
+function closeMenu() { sidebar.classList.remove("open"); menu.setAttribute("aria-expanded","false"); }
+menu.addEventListener("click", () => {
+  const open = sidebar.classList.toggle("open");
+  menu.setAttribute("aria-expanded", String(open));
+});
+const navLinks = [...document.querySelectorAll(".sidebar nav a")];
+navLinks.forEach(link => link.addEventListener("click", () => {
+  navLinks.forEach(a => a.classList.toggle("active",a===link));
+  closeMenu();
+}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
+document.addEventListener("click",e=>{if(!sidebar.contains(e.target)&&!menu.contains(e.target))closeMenu()});
+</script>
+</body></html>
